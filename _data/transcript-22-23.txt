@@ -1,0 +1,228 @@
+GAME 1
+
+SMOKES
+Dan Pass JJ 1st. Wesley Tag
+Dan Incomplete
+Dan Incomplete
+Dan Incomplete
+Jesus Punt Far
+
+ROADIES
+Frank Pass Geraci. Jesus Tag
+Frank Pass Geraci. Jesus Tag
+Frank RTD. Hat off
+
+SMOKES
+Dan Handoff JJ. Wesley Tag
+Jesus Handoff JJ 1st. Muse Tag
+Dan Pass Maca. Geraci Tag
+Dan Pass Jesus TD
+
+ROADIES
+Frank Pass Geraci. Jesus Tag
+Frank Pass Ray. Turkey Tag
+Frank Pass Geraci 1st. JJ Tag
+Frank Incomplete
+Frank Incomplete
+Frank Timeout
+Frank Incomplete
+Frank Incomplete
+
+SMOKES
+Dan Incomplete
+Dan Handoff Jesus 1st. Ray Tag
+Dan Handoff JJ. Ray Tag
+Dan Incomplete
+Dan Pass JJ TD
+
+ROADIES
+Frank Incomplete
+Frank Handoff Wesley. Labo Tag
+Frank Interception Maca
+
+SMOKES
+Dan Pass JJ 1st. Wesley Tag
+Dan Handoff Jesus. Muse Tag
+JJ Handoff Jesus RTD
+
+HALFTIME
+
+ROADIES
+Frank Incomplete
+Frank Incomplete
+Frank Incomplete
+Wesley Punt 
+
+SMOKES
+Dan Pass Labo. Muse Tag
+Dan Pass JJ. Wesley Tag
+Dan Incomplete
+Jesus Punt Far
+
+ROADIES
+Frank Pass Wesley. Maca Tag
+Frank Pass Muse. Turkey Tag
+Frank Pass Geraci 1st. Jesus Tag
+Frank Pass Geraci. Jesus Tag
+Frank Pass Geraci. Jesus Tag
+Frank Pass Geraci. Dan Tag
+Frank Pass Geraci TD
+
+SMOKES
+Jesus Holding Frank
+Dan Pass Jesus. Muse Tag
+Dan Handoff JJ 1st. Wesley Tag
+Dan Handoff JJ. Geraci Tag
+Dan Pass Jesus Down
+Dan Pass Maca TD
+
+ROADIES
+Dan Timeout
+Frank Pass Geraci. Maca Tag
+Frank Incomplete
+Frank Pass Dingo 1st. Jesus Tag
+Frank Pass Shoe TD
+
+SMOKES
+Dan Pass Jesus. Ray Tag
+Dan Handoff Jesus 1st. Dingo Tag
+Dan Pass JJ. Wesley Tag
+Dan Pass Maca. Dingo Tag
+Dan Incomplete
+Dan Pass Maca TD
+
+GAME 2
+
+DRIVERS
+Ken Handoff Colin. Delmonte Tag
+Ken Incomplete
+Ken Incomplete
+Colin Punt Far
+
+MOTHMEN
+Renzo Handoff Josh
+Renzo Pass Justin. Colin Tag
+Renzo Pass Justin 1st. Colin Tag
+Renzo Pass Justin TD
+
+DRIVERS
+Ken Handoff Colin
+Ken Pass McDermott 1st. Down
+Ken Pass Colin. Delmonte Tag
+Ken Interception Renzo. King Tag
+
+MOTHMEN
+Renzo Handoff Delmonte 1st. Liam Tag
+Renzo Pass Delmonte TD
+
+DRIVERS
+Ken Incomplete
+Ken Interception Delmonte DEFTD
+
+HALFTIME
+
+DRIVERS
+Justin Pass Renzo 1st. Out
+Renzo Handoff Delmonte. Colin Tag
+Renzo Pass Justin. Colin Tag
+Renzo Incomplete
+Renzo Incomplete
+
+DRIVERS
+Colin Incomplete
+Colin Incomplete
+Colin Pass Warner. Tyler Tag
+Colin Incomplete
+
+MOTHMEN
+Renzo Incomplete
+Renzo Handoff Delmonte. Colin Tag
+Renzo Incomplete
+Renzo Pass Josh TD
+
+DRIVERS
+Justin Timeout
+Colin Incomplete
+Colin Pass King. Josh Tag
+Colin Incomplete
+Colin Incomplete
+
+MOTHMEN
+Renzo Pass Justin TD
+
+GAME 3
+
+SMOKES
+Dan Incomplete
+Dan Pass Maca. Justin Tag
+Dan Pass JJ 1st. Delmonte Tag
+Dan Pass Maca. Renzo Tag
+Dan Handoff Jesus
+Dan Pass Maca TD
+
+MOTHMEN
+Renzo Incomplete
+Renzo Incomplete
+Justin Sac'd by Maca
+Justin Punt
+
+SMOKES
+Dan Incomplete
+Dan Handoff JJ. Delmonte Tag
+Dan Pass Maca. Delmonte Tag
+Dan Handoff Jesus. Delmonte Tag
+
+MOTHMEN
+Renzo Incomplete
+Renzo Handoff Justin Handoff Delmonte 1st. Turkey Tag
+Renzo Incomplete
+Renzo Pass Justin TD
+
+SMOKES
+Dan Pass JJ. Delmonte Tag
+Dan Incomplete
+Dan Pass Maca 1st. Delmonte Tag
+Dan Timeout
+Maca Handoff Jesus. Renzo Tag
+Dan Incomplete
+Dan Pass JJ. Delmonte Tag
+Dan Incomplete
+
+MOTHMEN
+Renzo Pass Delmonte TD
+
+SMOKES
+Dan Handoff Jesus
+Dan Incomplete
+Dan Pass JJ. Delmonte Tag
+Dan Incomplete
+Dan Handoff JJ. Justin Tag
+Dan Incomplete
+Dan Incomplete
+
+MOTHMEN
+Renzo Incomplete
+Renzo Handoff Justin Handoff Delmonte. Turkey Tag
+JJ Offsides
+Renzo Handoff Josh. Out
+Renzo Handoff Josh. Turkey Tag
+Renzo Incomplete
+Renzo Pass Justin TD
+
+HALFTIME
+
+MOTHMEN
+Renzo Pass Delmonte 1st. Jesus Tag
+Renzo Pass Suydam TD
+
+SMOKES
+Dan Incomplete
+Dan Handoff Jesus. Renzo Tag
+Dan Incomplete
+Jesus Punt
+
+MOTHMEN
+Renzo Handoff Delmonte. Maca Tag
+Renzo Pass Justin. Maca Tag
+Renzo Incomplete
+Renzo Pass Delmonte TD

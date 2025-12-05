@@ -1,0 +1,283 @@
+GAME 1
+
+ROADIES
+Geraci Incomplete
+Geraci Incomplete
+Geraci Run. McDermott Tag
+Fatty Pass Geraci 1st. Maca Tag
+Geraci Incomplete
+Geraci Incomplete
+Geraci Handoff Jesus. Ray Tag
+Geraci Incomplete
+
+SMOKES
+Maca Handoff Delmo. Fatty Tag
+Dan Pass Ray 1st. Matt Tag
+Dan Handoff Maca. Geraci Tag
+Dan Pass McDermott TD
+
+ROADIES
+Geraci Pass Shoe. Ray Tag
+Geraci Pass Jesus. McDermott Tag
+Geraci Handoff Jesus. McDermott Tag
+Geraci Pass Fatty TD
+
+SMOKES
+Dan Handoff McDermott. Shoe Tag
+Dan Handoff McDermott. Shoe Tag
+Dan Pass Maca 1st. Jesus Tag
+Dan Pass Maca. Down
+Dan Incomplete
+Fumble Dan. Down
+Dan Pass McDermott. Shoe Tag
+
+ROADIES
+Geraci Pass Dingo. Delmo Tag
+Geraci Handoff Jesus Run. McDermott Tag
+Geraci Pass Fatty 1st. Delmo Tag
+Geraci Pass Shoe. Josh Tag
+Geraci Incomplete
+Geraci Pass Dingo. Maca Tag
+Geraci Incomplete
+
+SMOKES
+Dan Incomplete
+Dan Pass Delmo. Jesus Tag
+Dan Interception Jesus
+
+ROADIES
+Geraci Pass Jesus 1st. McDermott Tag
+Geraci Pass Shoe. McDermott Tag
+Geraci Pass Shoe. Maca Tag
+Geraci Pass Shoe TD
+
+SMOKES
+Dan Handoff McDermott. Jesus Tag
+Dan Handoff McDermott. Geraci Tag
+??? ??? Delmo 1st?. ???
+Dan Handoff McDermott. Jesus Tag
+Dan Handoff Maca. Jesus Tag
+Dan Incomplete
+Dan Incomplete
+
+ROADIES
+Geraci Pass Labo. Dan Tag.
+Geraci Pass Fatty 1st. Delmo Tag
+Geraci Incomplete
+Geraci Incomplete
+Geraci Pass Fatty TD
+
+HALFTIME
+
+SMOKES
+Dan Pass Delmo 1st. Jesus Tag
+Dan Incomplete
+Dan Incomplete
+Dan Pass Maca. Fatty Tag
+Dan Incomplete
+
+ROADIES
+Geraci Pass Shoe. Maca Tag
+Geraci Pass Shoe. Maca Tag
+Geraci Incomplete
+Fatty Incomplete
+
+SMOKES (no first)
+Dan Pass Maca. Geraci Tag
+Dan Pass Maca. Geraci Tag
+Dan Pass McDermott TD
+
+ROADIES
+Geraci Pass Fatty. Delmo Tag
+Geraci Pass Fatty 1st. Delmo Tag
+Geraci Incomplete
+Geraci Incomplete
+Geraci Pass Fatty TD
+
+SMOKES
+Dan Incomplete
+Dan Incomplete
+Dan Pass McDermott 1st. Fatty Tag
+Maca Handoff Delmo. Fatty Tag
+Dan Handoff McDermott TD
+
+OVERTIME
+
+ROADIES
+Geraci Incomplete
+Geraci Pass Jesus Down
+Geraci Pass Dingo 1st. Delmo Tag
+Geraci Pass Fatty TD
+
+SMOKES
+Dan Pass Maca. Jesus Tag
+Dan Handoff McDermott. Fatty Tag
+Dan Incomplete
+Dan Incomplete
+
+GAME 2
+
+MOTHMEN
+Renzo Pass Justin. King Tag
+Renzo Incomplete
+Renzo Pass Justin. Ian Tag
+Renzo Pass Justin 1st. Koz Tag
+Renzo Pass Justin Down
+Renzo Pass Justin TD
+
+DRIVERS
+Frank Incomplete
+Frank Incomplete
+Frank Pass Ian 1st. Moth Tag
+Frank Handoff Ian
+Frank Pass King TD
+
+MOTHMEN
+Renzo Incomplete
+Justin Pass Josh. Ian Tag
+Renzo Pass Moth. King Tag
+Renzo Pass Justin TD
+
+DRIVERS
+Frank Pass JJ. Esco Tag
+Frank Pass Colin. Josh Tag
+Frank Pass Ian TD
+
+MOTHMEN
+Renzo Handoff Justin Handoff Josh. Ian Tag
+Renzo Pass Jonay Down
+Renzo Pass Justin 1st. King Tag
+Renzo Incomplete
+Renzo Pass Justin. King Tag
+Renzo Pass Moth TD
+
+DRIVERS
+Frank Pass Ken. Esco Tag
+Frank Pass Ian. Moth Tag
+Frank Incomplete
+Frank Pass King TD
+
+MOTHMEN
+Renzo Incomplete
+Renzo Incomplete
+	Video Repeats
+Renzo Pass Justin. Ian Tag
+Renzo Incomplete
+
+DRIVERS
+Frank Handoff JJ. Justin Tag
+Frank Incomplete
+Frank Pass JJ TD
+
+MOTHMEN
+Renzo Incomplete
+Renzo Pass Josh. JJ Tag
+Renzo Pass Justin. Ian Tag
+Renzo Pass Justin TD
+
+DRIVERS
+Frank Pass JJ. Moth Tag
+Frank Pass JJ 1st. Justin Tag
+Frank Handoff Ian. Justin Tag
+Frank Incomplete
+Frank Pass JJ TD
+
+MOTHMEN
+Renzo Handoff Josh. Ian Tag
+Renzo Pass Josh. Colin Tag
+Renzo Incomplete
+Renzo Incomplete
+
+GAME 3
+
+ROADIES
+Geraci Incomplete
+Geraci Pass Fatty. Ian Tag
+Geraci Incomplete
+Geraci Pass Fatty 1st. Out
+Geraci Incomplete
+Geraci Handoff Jesus. Colin Tag
+Geraci Pass Shoe. King Tag
+Geraci Incomplete
+
+DRIVERS
+Frank Pass Koz. Jesus Tag
+Frank Incomplete
+Frank Pass Ian TD
+
+ROADIES
+Geraci Pass Fatty. King Tag
+Geraci Pass Fatty 1st. Down
+Geraci Incomplete
+Geraci Pass Labo. Ken Tag
+Geraci Pass Shoe TD
+
+DRIVERS
+Frank Pass JJ. Dingo Tag
+Frank Pass JJ. Geraci Tag
+Frank Pass Ian 1st. Jesus Tag
+Frank Handoff JJ. Geraci Tag
+Frank Pass Ian TD
+
+ROADIES
+Geraci Incomplete
+Geraci Pass Fatty. Out
+Geraci Pass Fatty 1st. Ian Tag
+Geraci Pass Fatty TD
+
+DRIVERS
+Frank Pass Ian. Down
+Frank Pass Ian. Geraci Tag
+Frank Incomplete
+Frank Incomplete
+Frank Pass JJ TD
+
+HALFTIME
+
+DRIVERS
+Frank Pass Ian. Geraci Tag
+Frank Pass Ian. Geraci Tag
+Frank Pass Ian 1st. Geraci Tag
+Frank Incomplete
+Frank Pass Ian. Geraci Tag
+Frank Pass King. Dingo Tag
+Frank Incomplete
+
+ROADIES
+Geraci Pass Fatty. Colin Tag
+Geraci Pass Matt 1st. Ian Tag
+Geraci Pass Fatty. Colin Tag
+Geraci Incomplete
+Geraci Pass Fatty TD
+
+DRIVERS
+Frank Pass Colin. Fatty Tag
+Frank Pass JJ. Shoe Tag
+Frank Pass Ian 1st. Geraci Tag
+Frank Pass JJ TD
+
+ROADIES
+Geraci Run. King Tag
+Geraci Pass Fatty. Ian Tag
+Geraci Incomplete
+Geraci Incomplete
+
+DRIVERS
+Frank Incomplete
+Frank Incomplete
+Frank Incomplete
+Shoe Offsides
+Frank Incomplete
+
+ROADIES
+Geraci Pass Shoe 1st. King Tag
+Geraci Incomplete
+Geraci Pass Shoe. Colin Tag
+Geraci Pass Dingo. Colin Tag
+Geraci Incomplete
+
+TIMEOUT
+
+DRIVERS
+Frank Pass King. Dingo Tag
+Frank Pass King TD
