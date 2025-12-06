@@ -7,7 +7,7 @@ categories:
 tags:
 ---
 
-![Draft Party](https://legendsoflegion.com/draftnight2324banner.png)
+![Draft Party](https://legendsoflegion.com/assets/img/draftnight2324banner.png)
 
 
 <script src="https://kit.fontawesome.com/45ec0bc322.js" crossorigin="anonymous"></script>

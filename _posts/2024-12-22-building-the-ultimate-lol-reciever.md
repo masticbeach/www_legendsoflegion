@@ -8,7 +8,7 @@ tags:
   - Articles
 ---
 
-<img src="/delmonte_catch.png">
+<img src="/assets/img/delmonte_catch.png">
 
 I’ve created the perfect L.O.L. pass catcher using these 10 metrics.
 
