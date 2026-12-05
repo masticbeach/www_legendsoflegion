@@ -50,9 +50,18 @@ sidebar_link: false
 Year: 
 <select id="search-year" name="year">
   <option></option>
-  <option>2021-2022</option><option>2020-2021</option>
-  <option>2019-2020</option><option>2018-2019</option><option>2017-2018</option><option>2016-2017</option>
-  <option>2015-2016</option><option>2014-2015</option><option>2013-2014</option><option>2012-2013</option>
+  <option>2023-2024</option>
+  <option>2022-2023</option>
+  <option>2021-2022</option>
+  <option>2020-2021</option>
+  <option>2019-2020</option>
+  <option>2018-2019</option>
+  <option>2017-2018</option>
+  <option>2016-2017</option>
+  <option>2015-2016</option>
+  <option>2014-2015</option>
+  <option>2013-2014</option>
+  <option>2012-2013</option>
 </select>
 </div>
 
