@@ -21,29 +21,29 @@ td {vertical-align:middle;horizontal-align:center;}
 		<th>Roster</th>
 	</thead>
 	<tbody>
-		<tr>
-			<td>?</td>
-			<td>Shirley Estate Mothmen</td>
-			<td>John Suydam</td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>?</td>
+		<tr class="champs">
+			<td>1</td>
 			<td>Poospatuck Smokes</td>
 			<td>Dan O'Shea</td>
-			<td></td>
+			<td>Evan Meinke<br>Renzo Labo<br>Wesley Sullivan<br>Brendan McKnight<br>John Vega<br><s>Ray Sullivan</s><br><s>John Motovidlak</s></td>
 		</tr>
 		<tr>
-			<td>?</td>
+			<td>2</td>
+			<td>Shirley Estate Mothmen</td>
+			<td>John Suydam</td>
+			<td>Frank Semisa<br>J.J. Vernillo<br>Brian Merrick<br>John Maca<br>Matt King<br><br>Ken Silver<br><s>Reide Lynch</s></td>
+		</tr>
+		<tr>
+			<td>3</td>
 			<td>Neighborhood Roadies</td>
 			<td>Nick Muse</td>
-			<td></td>
+			<td>Ian Tully<br>Nick Geraci<br>James McDermott<br>Kevin McCarthy<br>Nick Delmonte<br>Matt Warner<br><s>Dan Escobar</s></td>
 		</tr>
 		<tr>
-			<td>?</td>
-			<td>?</td>
-			<td>?</td>
-			<td></td>
+			<td>4</td>
+			<td>Last of the Masticans</td>
+			<td>John Kossin</td>
+			<td>Justin O'Shea<br>Mateo Barahona<br>Colin Tully<br>Jesus Arancibia<br><s>Hayden Lynd</s><br>Joe Labo<br><s>Kyle Fichtner</s></td>
 		</tr>
 	</tbody>
 
